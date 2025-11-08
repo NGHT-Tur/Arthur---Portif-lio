@@ -1,0 +1,345 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIÁVEIS */
+:root {
+    --black-mode: #015C91;
+    --button-color: #88CDF6;
+    --cabecalho: #BCE6FF;
+    --cor-letra: #015C91;
+    --cor-do-titulo: #275E92;
+    --rodape: #BCE6FF;
+    --menu: #2C82B5;
+}
+
+/* BASE */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #BCE6FF;
+    color: var(--cor-letra);
+}
+
+/* CABEÇALHO */
+.linha {
+    background-color: var(--menu);
+    color: #fff;
+}
+
+.linha-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo {
+    height: 55px;
+}
+
+.lg {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: flex-end;
+}
+
+.btn {
+    padding: 0.4rem 0.9rem;
+    text-decoration: none;
+    color: #f0f8ff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    background: var(--black-mode);
+    box-shadow: -3px 3px 1px #BCE6FF;
+    border-radius: 999px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+    transform: translate(-1px, 1px);
+    box-shadow: -1px 1px 1px #BCE6FF;
+    background: #01456c;
+}
+
+/* SEÇÃO INTRODUÇÃO */
+.intro {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.intro-text {
+    flex: 1 1 250px;
+}
+
+.in1 {
+    color: #78AAC8;
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.in2 {
+    color: var(--cor-do-titulo);
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.intro-img {
+    flex: 0 1 250px;
+    max-width: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--menu);
+    align-self: center;
+}
+
+/* TÍTULOS DE SESSÃO */
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: var(--cor-do-titulo);
+    font-weight: 700;
+}
+
+.section-title.light {
+    color: #BCE6FF;
+}
+
+/* SOBRE MIM */
+.sobre {
+    background-color: var(--menu);
+    padding: 3.5rem 1.5rem;
+}
+
+.sobre-box {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #A8DFFF;
+    border-radius: 10px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.sobre-text {
+    flex: 1 1 260px;
+    color: var(--cor-do-titulo);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.profile-pic {
+    flex: 0 0 150px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("MinhaFoto.png");
+    background-size: cover;
+    background-position: center;
+    background-color: var(--black-mode);
+}
+
+/* HABILIDADES */
+.skills {
+    padding: 3.5rem 1.5rem;
+    text-align: center;
+}
+
+.skills-grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+}
+
+.skill-item {
+    border: 2px solid var(--menu);
+    border-radius: 10px;
+    padding: 1rem;
+    background: #E5F4FF;
+}
+
+.skill-item p {
+    color: var(--menu);
+    font-weight: 600;
+}
+
+/* PROJETOS */
+.projetos {
+    background-color: var(--menu);
+    padding: 3.5rem 1.5rem 3rem;
+}
+
+.projetos-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.5rem;
+}
+
+.projeto-item {
+    display: block;
+    background: #A8DFFF;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #88CDF6;
+}
+
+.projeto-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* CONTATO/FORMULÁRIO */
+.contato {
+    padding: 3.5rem 1.5rem;
+    text-align: center;
+}
+
+.contato-text {
+    font-size: 1rem;
+    color: var(--cor-letra);
+}
+
+/* RODAPÉ */
+.footer {
+    background-color: var(--menu);
+    color: #88CDF6;
+    text-align: center;
+    padding: 1rem;
+}
+
+.rodape {
+    font-size: 1rem;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .linha-inner {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .intro {
+        padding-top: 2.5rem;
+        text-align: center;
+    }
+
+    .intro-text {
+        text-align: center;
+    }
+
+    .in1 {
+        font-size: 1.4rem;
+    }
+
+    .in2 {
+        font-size: 2rem;
+    }
+
+    .intro-img {
+        margin: 0 auto;
+    }
+
+    .sobre-box {
+        text-align: center;
+    }
+
+    .sobre-text {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .lg {
+        font-size: 1rem;
+    }
+
+    .btn {
+        font-size: 0.85rem;
+        padding: 0.35rem 0.75rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .in2 {
+        font-size: 1.8rem;
+    }
+}
+.cont {
+  background: var(--cont);
+  border-radius: 15px;
+  padding: clamp(24px, 6vw, 48px);
+  margin: 0 auto 60px;
+  width: min(90%, 600px);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+  .cont form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .cont label {
+    font-weight: 600;
+    color: var(--c);
+  }
+  .cont input, .cont textarea {
+    width: 100%;
+    color: var(--c);
+    background-color: var(--mg);
+    border-radius: 8px;
+    padding: 10px;
+    border: 1.5px solid #7f7fbf;
+    font-size: 1rem;
+  }
+  .cont textarea { height: 100px; }
+  .cont button {
+    background: #232f9a;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: center;
+    transition: 0.3s ease;
+  }
+  .cont button:hover {
+    background: #1c2dc9;}
